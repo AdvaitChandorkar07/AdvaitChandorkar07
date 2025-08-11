@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Advait Chandorkar, a mechanical engineering student at IIT Ropar, <br>with a minor in electrical engineering. I possess a strong passion for delving <br>into a wide array of subjects and actively participating in <br>interdisciplinary projects that foster collaboration between mechanical and electrical engineering realms.
+I am Advait Chandorkar, a mechanical engineer from IIT Ropar, <br>with a minor in electrical engineering. I possess a strong passion for delving <br>into a wide array of subjects and actively participating in <br>interdisciplinary projects that foster collaboration between mechanical and electrical engineering realms.
 
 
 # 💻 Tech Stack:
