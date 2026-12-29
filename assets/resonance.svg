@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 185" width="850" height="185">
+  <defs>
+    <linearGradient id="thermalWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7B72" />
+      <stop offset="50%" stop-color="#A371F7" />
+      <stop offset="100%" stop-color="#58A6FF" />
+    </linearGradient>
+    <linearGradient id="thermalWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFA657" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#79C0FF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#D2A8FF" stop-opacity="0.7" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="850" height="185" rx="12" />
+    </clipPath>
+    <style>
+      .bg { fill: #0D1117; }
+      .border { fill: none; stroke: #30363D; stroke-width: 1.5; }
+      .grid { stroke: #21262D; stroke-width: 1; }
+      .hud { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #8B949E; letter-spacing: 0.8px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #F0F6FC; }
+      .subtitle { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #58A6FF; }
+      .dot { fill: #3FB950; animation: pulse 2s ease-in-out infinite; }
+      .w1 { animation: drift1 6s linear infinite; }
+      .w2 { animation: drift2 9s linear infinite; }
+      .w3 { animation: drift3 4.5s linear infinite; }
+      @keyframes drift1 { from { transform: translateX(0px); } to { transform: translateX(-200px); } }
+      @keyframes drift2 { from { transform: translateX(-200px); } to { transform: translateX(0px); } }
+      @keyframes drift3 { from { transform: translateX(0px); } to { transform: translateX(-100px); } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect class="bg" x="0" y="0" width="850" height="185" rx="12" />
+
+    
+    <g class="grid" opacity="0.65">
+      <line x1="0" y1="46" x2="850" y2="46" />
+      <line x1="0" y1="92" x2="850" y2="92" />
+      <line x1="0" y1="138" x2="850" y2="138" />
+      <line x1="170" y1="0" x2="170" y2="185" />
+      <line x1="340" y1="0" x2="340" y2="185" />
+      <line x1="510" y1="0" x2="510" y2="185" />
+      <line x1="680" y1="0" x2="680" y2="185" />
+    </g>
+
+    
+    <g fill="none" stroke-linecap="round">
+      <path class="w2" stroke="url(#thermalWave2)" stroke-width="1.8" opacity="0.5" d="M 0 112 Q 50 82 100 112 T 200 112 T 300 112 T 400 112 T 500 112 T 600 112 T 700 112 T 800 112 T 900 112 T 1000 112 T 1100 112" />
+      <path class="w3" stroke="#58A6FF" stroke-width="1.2" opacity="0.35" d="M 0 112 Q 25 94 50 112 T 100 112 T 150 112 T 200 112 T 250 112 T 300 112 T 350 112 T 400 112 T 450 112 T 500 112 T 550 112 T 600 112 T 650 112 T 700 112 T 750 112 T 800 112 T 850 112 T 900 112 T 950 112" />
+      <path class="w1" stroke="url(#thermalWave1)" stroke-width="2.6" d="M 0 112 Q 50 68 100 112 T 200 112 T 300 112 T 400 112 T 500 112 T 600 112 T 700 112 T 800 112 T 900 112 T 1000 112 T 1100 112" />
+    </g>
+
+    
+    <circle class="dot" cx="28" cy="26" r="4" />
+    <text class="hud" x="40" y="30">MULTIPHYSICS // ROBOTICS // GAME THEORY</text>
+    <text class="hud" x="824" y="30" text-anchor="end">RESIDUAL: 1.0e-6  •  CONVERGED</text>
+
+    
+    <text class="title" x="28" y="82">Advait Chandorkar</text>
+    <text class="subtitle" x="28" y="104">MSc @ TU Delft  ·  B.Tech (Hons) @ IIT Ropar</text>
+
+    
+    <text class="hud" x="28" y="166">PDEs · FEM · Control · Embedded Systems</text>
+    <text class="hud" x="824" y="166" text-anchor="end">♪ Harmonics &amp; Acoustics</text>
+  </g>
+
+  <rect class="border" x="1" y="1" width="848" height="183" rx="12" />
+</svg>
